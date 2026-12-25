@@ -84,6 +84,16 @@
                     width="42"
                     height="42"
             /></a>
+                <a
+                target="_blank"
+                href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
+                style="display: block"
+                ><img
+                    src="https://wiki.postgresql.org/wiki/File:PostgreSQL_logo.3colors.svg"
+                    alt="git"
+                    width="42"
+                    height="42"
+            /></a>
             <a
                 target="_blank"
                 href="https://www.vectorlogo.zone/logos/figma/figma-icon.svg"
