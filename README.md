@@ -99,7 +99,7 @@
                 href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
                 style="display: block"
                 ><img
-                    src="https://github.com/mongodb-js/leaf/blob/master/dist/mongodb-leaf_32x32.png"
+                    src="https://github.com/mongodb-js/leaf/blob/master/dist/mongodb-leaf_128x128.png"
                     alt="git"
                     width="42"
                     height="42"
