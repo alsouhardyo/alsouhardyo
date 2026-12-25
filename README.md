@@ -54,6 +54,16 @@
                     width="42"
                     height="42"
             /></a>
+                 <a
+                target="_blank"
+                href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
+                style="display: block"
+                ><img
+                    src="https://nodejs.org/static/logos/nodejsHex.svg"
+                    alt="javascript"
+                    width="42"
+                    height="42"
+            /></a>
             <a
                 target="_blank"
                 href="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
