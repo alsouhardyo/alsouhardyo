@@ -94,6 +94,16 @@
                     width="42"
                     height="42"
             /></a>
+                <a
+                target="_blank"
+                href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"
+                style="display: block"
+                ><img
+                    src="https://github.com/mongodb-js/leaf/blob/master/dist/mongodb-leaf_32x32.png"
+                    alt="git"
+                    width="42"
+                    height="42"
+            /></a>
             <a
                 target="_blank"
                 href="https://www.vectorlogo.zone/logos/figma/figma-icon.svg"
@@ -101,16 +111,6 @@
                 ><img
                     src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg"
                     alt="figma"
-                    width="42"
-                    height="42"
-            /></a>
-            <a
-                target="_blank"
-                href="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg"
-                style="display: block"
-                ><img
-                    src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg"
-                    alt="illustrator"
                     width="42"
                     height="42"
             /></a>
